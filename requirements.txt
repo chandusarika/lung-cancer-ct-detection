@@ -24,3 +24,8 @@ pyradiomics==3.0.1
 
 # Data download
 requests>=2.31
+
+# Demo notebook
+jupyter>=1.0
+nbconvert>=7.16
+ipykernel>=6.29
